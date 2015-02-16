@@ -8,8 +8,9 @@ Demultiplexing applications:
 * NextSeq: bcl2fastq2 http://support.illumina.com/downloads/bcl2fastq-conversion-software-v215.html
 
 Demultiplexing results:
-* One data file / directory per project
- * 
+* One directory per project
+ * One subdirectory per sample in a project
+  * Contains fast.gz files
 * Global demultiplexing statistics
 
 Inputs to the demultiplexing process (per flowcell):
