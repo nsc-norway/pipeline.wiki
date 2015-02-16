@@ -13,11 +13,14 @@ Demultiplexing results:
 * One data file / directory per sample
 * Global demultiplexing statistics
 
-Inputs to the demultiplexing process:
+Inputs to the demultiplexing process (per flowcell):
 * Data in BCL format. One dataset per flowcell.
+* Per-project information:
+ * Project name
 * Per-sample information:
- * ssa
- * sasa
+ * Project
+ * Lane
+ * Index
 
 
 
