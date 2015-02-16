@@ -17,10 +17,14 @@ Inputs to the demultiplexing process (per flowcell):
 * Data in BCL format. One dataset per flowcell.
 * Per-project information:
  * Project name
+ * Read length
+ * Number of indexes
+ * Index read length
 * Per-sample information:
  * Project
  * Lane
  * Index
-
+* Per lane information
+ * Index type used
 
 
