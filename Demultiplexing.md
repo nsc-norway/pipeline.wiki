@@ -10,7 +10,7 @@ Demultiplexing applications:
 Demultiplexing results:
 * One directory per project
  * One subdirectory per sample in a project
-  * Contains fast.gz files
+   * Contains fastq.gz files
 * Global demultiplexing statistics
 
 Inputs to the demultiplexing process (per flowcell):
