@@ -9,4 +9,15 @@ Demultiplexing applications:
 * MiSeq: done internally on the instrument computer by MiSeq Reporter
 * NextSeq: bcl2fastq2 http://support.illumina.com/downloads/bcl2fastq-conversion-software-v215.html
 
-Inputs:
+Demultiplexing results:
+* One data file / directory per sample
+* Global demultiplexing statistics
+
+Inputs to the demultiplexing process:
+* Data in BCL format. One dataset per flowcell.
+* Per-sample information:
+ * ssa
+ * sasa
+
+
+
