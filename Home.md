@@ -29,7 +29,7 @@ The "move_results" script moves the result files into a standard file structure.
 Lightweight reporting scripts which don't depend on FastQC or any other computations. The "emails" script generates reports in a format helpful for NSC to send out delivery emails. The "update_lims" script posts the demultiplexing stats to the LIMS process. 
 
 #### 60. FastQC
-Invokes FastQC on a compute node, and organises the output files into a manageable structure.
+Invokes FastQC (http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) on a compute node, and organises the output files into a manageable structure.
 
 #### 70. Reports
 Generates reports using the output of FastQC and the demultiplexing stats.
