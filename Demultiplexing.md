@@ -16,6 +16,7 @@ Demultiplexing results:
  * One subdirectory per sample in a project
    * Contains fastq.gz files
 * Global demultiplexing statistics
+
 The structure and naming of the fastq files is changed by the NSC scripts to keep the data delivery format consistent even when the underlying tools change.
 
 While not required, samples from different projects are typically kept separate, and not multiplexed. 
