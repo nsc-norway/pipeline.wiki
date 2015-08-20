@@ -1,11 +1,15 @@
 # Illumina demultiplexing
 
-The demultiplexing process separates the data from each run into data files for each sample. It also converts the data from BCL format into compressed fastq format (fastq.gz).
+Illumina sequencing is typically done with multiple samples pooled and processed in a single experiment, as it is seldom necessary to have the full data of the run for a single sample.
 
-Demultiplexing applications:
-* HiSeq: bcl2fastq (previously known as CASAVA) http://support.illumina.com/downloads/bcl2fastq_conversion_software_184.html
+The demultiplexing process separates the data from each experiment into data files for each sample. It also converts the data from BCL format into compressed fastq format (fastq.gz). Fastq is a de-facto standard format for DNA and RNA sequence data, used by almost all downstream applications for research and clinical purposes.
+
+Demultiplexing applications for Illumina sequencers:
+* HiSeq, NextSeq: bcl2fastq 2 http://support.illumina.com/downloads/bcl2fastq-conversion-software-v217.html
 * MiSeq: done internally on the instrument computer by MiSeq Reporter
-* NextSeq: bcl2fastq2 http://support.illumina.com/downloads/bcl2fastq-conversion-software-v215.html
+
+
+## Demultiplexing details
 
 Demultiplexing results:
 * One directory per project
